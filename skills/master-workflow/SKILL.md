@@ -12,7 +12,7 @@ End-to-end execution contract for greenfield projects and multi-module refactors
 ## Stage 1: Context & Architecture Contract (Before Code)
 
 1. **Memory**: Query `memory-mcp_memory-graph` (`search_nodes`) for prior decisions on this project.
-2. **Trade-offs**: If data models, auth, or scope are open, run `brainstorming` (add `sequential-thinking_sequential-thinking` for multi-constraint security/state problems). Get user sign-off on a short **Architecture Contract** (stack, trust boundaries, failure modes, non-goals) before scaffolding.
+2. **Trade-offs & XY Check**: If data models, auth, or scope are open, run `brainstorming` (add `sequential-thinking_sequential-thinking` for multi-constraint security/state problems). Get user sign-off on a short **Architecture Contract** (stack, trust boundaries, failure modes, non-goals) before scaffolding.
 3. **SDK Grounding**: Verify current APIs via `context7_context7` (`resolve-library-id` -> `query-docs`) or `fetch-mcp_web-fetch`.
 4. **One Plan**: Use `openspec-propose` if `openspec/` exists; otherwise write an atomic plan via `writing-plans` and track active steps in `update_steps` (touch `bd` / `beads` only if `.beads/` already exists).
 
@@ -32,8 +32,8 @@ End-to-end execution contract for greenfield projects and multi-module refactors
 
 ## Stage 3: Vertical-Slice Implementation
 
-1. **Minimalism (`ponytail`)**: Build thin end-to-end slices reusing stdlib and existing repo helpers before adding packages.
-2. **Targeted TDD (`test-driven-development`)**: Write failing tests **first** for auth/security, money/billing, parsers, state machines, and bug fixes. Keep glue code on `ponytail` rules.
+1. **Narrow Scope × Complete Plumbing (`ponytail` + `pragmatic-intuition`)**: Keep horizontal scope minimal (stdlib/repo helpers first, zero speculative abstractions), while closing all 5 unspoken vertical gaps (idiom match, caller blast-radius, runtime/race defense, and all 4 UI states: loading, empty, error, synced).
+2. **Targeted TDD (`test-driven-development`)**: Write failing tests **first** for auth/security, money/billing, parsers, state machines, and bug fixes.
 3. **Motion Craft**: Apply `emil-design-eng` (and `animate`, `choreograph`, `gestures`, `animate-expo`, `mobile-native`) only where motion clarifies spatial/state changes (composite-only properties; overrides GSAP presets).
 4. **Parallelism**: Fan out independent modules with zero shared mutable state via `dispatching-parallel-agents` / `subagent-driven-development` (or recommend `/teamwork`).
 
@@ -49,5 +49,5 @@ End-to-end execution contract for greenfield projects and multi-module refactors
 | :--- | :--- |
 | Pre-loading 10+ skills upfront | Load only the skill needed for the active stage. |
 | Auto-invoking `ask-emil`, `pick-ui-library`, `prototype`, `review-animations`, `learn-taste` | Disabled for models (`disable-model-invocation: true`); recommend as `/slash` commands instead. |
-| Running `beads`, `openspec`, and markdown plans together | Use **one** tracker (`openspec/` > `.beads/` > `update_steps`). |
+| Confusing `ponytail` with happy-path laziness | Cut unrequested *features*, never cut loading/error states, race guards, or caller updates. |
 | Calling `chrome-devtools` without an active MCP server | Use the built-in `browser` subagent unless a DevTools MCP is listed in `<mcp_servers>`. |

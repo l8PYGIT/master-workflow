@@ -1,8 +1,8 @@
 {
   "name": "master-workflow",
-  "displayName": "Master Dev Workflow (Principal Engineer Playbook)",
-  "description": "Lean Principal Engineer precedence rules and greenfield/refactor playbook coordinating Superpowers, Ponytail, Serena, Context7, UI/UX Pro Max, and Emil Design Engineering without context bloat.",
-  "version": "2.0.0",
+  "displayName": "Master Dev Workflow (Principal Engineer & Pragmatic Intuition)",
+  "description": "Lean Principal Engineer precedence rules, Claude-style pragmatic gap-filling (narrow scope, complete plumbing with Ponytail), and a 4-stage greenfield/refactor playbook.",
+  "version": "2.1.0",
   "author": {
     "name": "l8PY",
     "url": "https://github.com/l8PYGIT"
@@ -12,7 +12,7 @@
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Architect and build a new project from scratch with /master-workflow",
-    "Plan and execute a multi-module refactor using /master-workflow",
-    "Audit this codebase as a principal engineer (report only first)"
+    "Implement this feature completely (close unspoken edge cases without bloat) using /pragmatic-intuition",
+    "Plan and execute a multi-module refactor using /master-workflow"
   ]
 }

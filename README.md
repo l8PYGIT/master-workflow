@@ -1,92 +1,78 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Master Workflow — Principal Engineer Playbook & Precedence Rules for AI Coding Agents" width="100%" />
+  <img src="./assets/banner.jpg" alt="Master Workflow — Principal Engineer Playbook & Pragmatic Intuition for AI Coding Agents" width="100%" />
 </p>
 
 <p align="center">
-  <a href="#installation"><img src="https://img.shields.io/badge/Antigravity-Plugin_v2.0-6366F1?style=for-the-badge" alt="Antigravity Plugin v2.0" /></a>
-  <a href="#conflict--tool-precedence-tie-breakers"><img src="https://img.shields.io/badge/Zero--Bloat-Tie--Breakers-22D3EE?style=for-the-badge" alt="Zero-Bloat Tie-Breakers" /></a>
+  <a href="#installation"><img src="https://img.shields.io/badge/Antigravity-Plugin_v2.1-6366F1?style=for-the-badge" alt="Antigravity Plugin v2.1" /></a>
+  <a href="#narrow-scope--complete-plumbing-ponytail--pragmatic-intuition"><img src="https://img.shields.io/badge/Ponytail_%C3%97_Intuition-Zero--Bloat_Depth-22D3EE?style=for-the-badge" alt="Ponytail x Intuition" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-A855F7?style=for-the-badge" alt="MIT License" /></a>
   <a href="./README.fa.md"><img src="https://img.shields.io/badge/فارسی-README.fa.md-10B981?style=for-the-badge" alt="Persian README" /></a>
 </p>
 
 <h3 align="center">
-  70+ skills installed shouldn't mean 50,000 wasted tokens before line one of code.<br/>
-  <strong>Master Workflow v2.0</strong> enforces deterministic conflict tie-breakers on daily tasks and a lazy-loaded 4-stage Principal Engineer playbook on greenfield builds.
+  Stop choosing between "happy-path laziness" and "over-engineered bloat."<br/>
+  <strong>Master Workflow v2.1</strong> combines deterministic skill tie-breakers, <strong>Pragmatic Intuition</strong> (closing unspoken edge cases), and a lazy-loaded 4-stage Principal Engineer playbook.
 </h3>
 
 ---
 
-## What Changed in v2.0?
+## Architecture Overview (`v2.1`)
 
-Most "orchestrator" prompts hurt agent quality by forcing the model to cascade-load 10+ conflicting skills on every single turn. **Master Workflow v2.0** eliminates context thrashing with a strict split:
-
-1. **`rules/AGENTS.md` (Always-On Tie-Breakers, 27 lines)** — does **not** force-load `master-workflow` on routine edits. Instead, it resolves ideological conflicts between installed plugins using observable conditions (`ponytail` vs. `test-driven-development`, `emil` motion vs. `ui-ux-pro-max` GSAP presets, single task tracker precedence, and model-invocable skills vs. user-only `/slash` commands).
-2. **`skills/master-workflow/SKILL.md` (On-Demand Playbook, < 500 words)** — loads **only** on greenfield projects, multi-module architectural refactors, or explicit `/master-workflow` invocations, guiding the agent through 4 crisp stages without repeating built-in system prompt catalogs.
+1. **`rules/AGENTS.md` (Always-On Posture & Tie-Breakers)** — active on every turn without cascade-loading 10+ skills. Enforces Principal Engineer judgment, resolves plugin conflicts deterministically, and pairs `ponytail` minimalism with unspoken gap-filling.
+2. **`skills/pragmatic-intuition/SKILL.md` (`/pragmatic-intuition`, < 350 words)** — turns terse or half-formed feature requests into production-complete changes by closing the **5 Unspoken Gaps** (idiom camouflage, caller blast-radius, defensive runtime/race guards, 4 UI states, and XY-problem radar) without adding unrequested features.
+3. **`skills/master-workflow/SKILL.md` (`/master-workflow`, < 500 words)** — loads **only** on greenfield projects, multi-module architectural refactors, or explicit `/master-workflow` calls.
 
 ---
 
-## Architecture & 4-Stage Greenfield Playbook
+## Narrow Scope × Complete Plumbing (`ponytail` × `pragmatic-intuition`)
+
+Most coding setups break in one of two ways: strict minimalism produces fragile 5-line happy-path code, while "be thorough" prompts produce bloated enterprise abstractions. `v2.1` separates them onto two orthogonal axes:
+
+- **Horizontal Axis (`ponytail` = Scope Width)**: Never invent new rooms. Zero unrequested features, config flags, speculative wrappers, or unnecessary packages.
+- **Vertical Axis (`pragmatic-intuition` = Execution Depth)**: Finish 100% of the plumbing inside the room the user asked for — silently closing 5 unspoken gaps:
+  1. **Idiom Camouflage**: Read 2–3 neighboring files first and match existing naming, error handling, and house helpers.
+  2. **Blast-Radius Closure**: Grep and update all affected callers, types, schemas, imports, mocks, and tests.
+  3. **Defensive Plumbing**: Guard `null`/empty inputs, timeouts, double-submits/race conditions (`AbortController` / idempotency), and resource cleanup.
+  4. **4 UI States** *(UI tasks)*: Ship `loading/disabled`, `empty`, `error`, and post-action state sync alongside the happy path.
+  5. **XY-Problem Radar**: Flag hidden security, data-loss, or UX traps in 1–2 lines before blindly implementing a dangerous literal request.
+
+---
+
+## 4-Stage Greenfield Playbook (`/master-workflow`)
 
 ```mermaid
 flowchart LR
     S1["Stage 1: Architecture Contract<br/>Memory Graph • Brainstorming • Context7 • Single Plan"] -->
     S2["Stage 2: UI & RTL Tokens<br/>(UI tasks only)<br/>Modern Web • UI/UX Pro Max (--rtl) • Primitives"] -->
-    S3["Stage 3: Vertical Slices<br/>Ponytail Minimalism • Targeted TDD • Emil Motion"] -->
+    S3["Stage 3: Vertical Slices<br/>Ponytail × Pragmatic Intuition • Targeted TDD • Emil Motion"] -->
     S4["Stage 4: Hard Verification<br/>Build/Tests (RTK) • Browser Subagent • break-ui • Final Diff Audit"]
 ```
 
-### Conflict & Tool Precedence (Tie-Breakers)
+### Conflict & Tool Precedence Matrix
 
-| Conflict / Decision | Deterministic Rule in `v2.0` |
+| Conflict / Decision | Deterministic Rule |
 | :--- | :--- |
-| **`ponytail` vs. `test-driven-development`** | **Default to `ponytail`** (smallest complete diff, stdlib first). Escalate to strict Red-Green TDD **only** for auth/security, money/billing, parsers, state machines, and bug regressions. |
-| **Multiple Task Trackers** | Pick **one** source of truth per repo: `openspec/` -> `.beads/` (`bd`, never `bd init` unprompted) -> native `update_steps`. |
-| **File Reading vs. LSP** | Use `serena_serena-lsp` symbol navigation when a repository exceeds `50` source files. |
-| **UI Tokens vs. Motion Philosophy** | Use `ui-ux-pro-max` (`python3 "$HOME/.../search.py"`, plus `--rtl` for Persian/Arabic/Hebrew) **once** for palettes/tokens; **Emil** (`emil-design-eng`, `animate`, `choreograph`, `gestures`) overrides GSAP presets for interactions and motion. |
-| **User-Only Emil Slash Skills** | Never auto-invoke `disable-model-invocation: true` skills (`/ask-emil`, `/pick-ui-library`, `/prototype`, `/review-animations`, `/learn-taste`); recommend them to the user as `/slash` commands when appropriate. |
-| **Live Browser Verification** | Delegate rendered UI, console, and RTL checks to Antigravity's built-in `browser` subagent (and stress-test worst-case/Persian strings with `break-ui`). |
+| **`ponytail` vs. `pragmatic-intuition`** | `ponytail` caps horizontal feature scope; `pragmatic-intuition` mandates vertical edge-case, caller, and 4-state UI completeness. |
+| **`ponytail` vs. `test-driven-development`** | Default to `ponytail`; escalate to strict Red-Green TDD **only** for auth/security, money/billing, parsers, state machines, and bug fixes. |
+| **Multiple Task Trackers** | Pick **one** tracker per repo: `openspec/` -> `.beads/` (`bd`, never `bd init` unprompted) -> native `update_steps`. |
+| **File Reading vs. LSP** | Query symbols via `serena_serena-lsp` when a repository exceeds `50` source files. |
+| **UI Tokens vs. Motion Philosophy** | Use `ui-ux-pro-max` (`--rtl` for Persian/Arabic/Hebrew) once for palettes/tokens; **Emil** (`emil-design-eng`, `animate`, `choreograph`, `gestures`) overrides GSAP presets for motion. |
+| **User-Only Emil Slash Skills** | Recommend `/ask-emil`, `/pick-ui-library`, `/prototype`, `/review-animations`, `/learn-taste` to the user; never auto-invoke (`disable-model-invocation: true`). |
+| **Live Browser Verification** | Delegate rendered UI, console, and RTL checks to Antigravity's built-in `browser` subagent + `break-ui`. |
 
 ---
 
 ## Installation
 
-### Google Antigravity (Global Plugin)
-
-Clone directly into your Antigravity plugins directory (or `git pull` to upgrade from v1.0):
-
 ```bash
 git clone https://github.com/l8PYGIT/master-workflow.git ~/.gemini/config/plugins/master-workflow
 ```
 
-Antigravity discovers `plugin.json`, applies `rules/AGENTS.md` automatically, and exposes `/master-workflow` on demand.
-
-### Project-Scoped Installation (Team Repo)
+Upgrade an existing clone:
 
 ```bash
-mkdir -p .agents/skills .agents/rules
-cp -r master-workflow/skills/master-workflow .agents/skills/
-cp master-workflow/rules/AGENTS.md .agents/rules/master-workflow.md
+git -C ~/.gemini/config/plugins/master-workflow pull
 ```
-
-### Compatible Ecosystems
-
-Follows the open Agent Skills (`SKILL.md`) and `AGENTS.md` specifications — compatible with **Google Antigravity**, **Claude Code**, **Cursor**, **Codex CLI**, **OpenCode**, and **Windsurf**.
-
----
-
-## Usage Examples
-
-### 1. Greenfield Full-Stack / RTL Build
-```text
-/master-workflow Build a Persian (RTL) invoicing & analytics app with Next.js, authentication, and billing ledger.
-```
-- Locks a concise **Architecture Contract** and verifies SDK docs via `context7` before scaffolding.
-- Checks `--rtl` layout compatibility and exports CSS tokens via `ui-ux-pro-max`.
-- Applies strict Red-Green TDD on auth and billing math while keeping UI glue minimal (`ponytail` + `emil-design-eng`).
-- Verifies build/tests and inspects live RTL rendering via the `browser` subagent + `break-ui`.
-
-### 2. Daily Feature / Bugfix (Zero Orchestrator Overhead)
-Just ask normally — `AGENTS.md` keeps skills lazy-loaded, enforces `ponytail` minimalism, requires a failing regression test first on bug fixes, and blocks unverified completion claims.
 
 ---
 
@@ -94,18 +80,20 @@ Just ask normally — `AGENTS.md` keeps skills lazy-loaded, enforces `ponytail` 
 
 ```text
 master-workflow/
-├── plugin.json                        # Antigravity plugin manifest (v2.0.0)
+├── plugin.json                              # Antigravity plugin manifest (v2.1.0)
 ├── rules/
-│   └── AGENTS.md                      # Always-on Principal Engineer posture & conflict tie-breakers
+│   └── AGENTS.md                            # Always-on Principal posture, Intuition & conflict tie-breakers
 ├── skills/
-│   └── master-workflow/
-│       └── SKILL.md                   # On-demand 4-stage greenfield & refactor playbook (< 500 words)
+│   ├── master-workflow/
+│   │   └── SKILL.md                         # On-demand 4-stage greenfield & refactor playbook (< 500 words)
+│   └── pragmatic-intuition/
+│       └── SKILL.md                         # Unspoken gap-filling & blast-radius protocol (< 350 words)
 ├── assets/
-│   ├── banner.jpg                     # GitHub README hero banner
-│   └── logo.svg                       # Vector plugin logo
-├── README.md                          # English documentation
-├── README.fa.md                       # Persian documentation (مستندات فارسی)
-└── LICENSE                            # MIT License
+│   ├── banner.jpg                           # GitHub README hero banner
+│   └── logo.svg                             # Vector plugin logo
+├── README.md                                # English documentation
+├── README.fa.md                             # Persian documentation (مستندات فارسی)
+└── LICENSE                                  # MIT License
 ```
 
 ---
