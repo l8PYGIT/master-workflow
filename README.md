@@ -1,95 +1,66 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="Master Workflow — Senior Engineer Orchestrator for AI Coding Agents" width="100%" />
+  <img src="./assets/banner.jpg" alt="Master Workflow — Principal Engineer Playbook & Precedence Rules for AI Coding Agents" width="100%" />
 </p>
 
 <p align="center">
-  <a href="#installation"><img src="https://img.shields.io/badge/Antigravity-Plugin-6366F1?style=for-the-badge" alt="Antigravity Plugin" /></a>
-  <a href="#compatible-ecosystems"><img src="https://img.shields.io/badge/Skills_%2B_MCP-Orchestrator-22D3EE?style=for-the-badge" alt="Skills + MCP Orchestrator" /></a>
+  <a href="#installation"><img src="https://img.shields.io/badge/Antigravity-Plugin_v2.0-6366F1?style=for-the-badge" alt="Antigravity Plugin v2.0" /></a>
+  <a href="#conflict--tool-precedence-tie-breakers"><img src="https://img.shields.io/badge/Zero--Bloat-Tie--Breakers-22D3EE?style=for-the-badge" alt="Zero-Bloat Tie-Breakers" /></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-A855F7?style=for-the-badge" alt="MIT License" /></a>
   <a href="./README.fa.md"><img src="https://img.shields.io/badge/فارسی-README.fa.md-10B981?style=for-the-badge" alt="Persian README" /></a>
 </p>
 
 <h3 align="center">
-  Stop manually invoking 15 skills every time you start a project.<br/>
-  Let one disciplined <strong>Senior Engineer Orchestrator</strong> coordinate your entire Skills &amp; MCP toolbelt automatically.
+  70+ skills installed shouldn't mean 50,000 wasted tokens before line one of code.<br/>
+  <strong>Master Workflow v2.0</strong> enforces deterministic conflict tie-breakers on daily tasks and a lazy-loaded 4-stage Principal Engineer playbook on greenfield builds.
 </h3>
 
 ---
 
-## Why Master Workflow?
+## What Changed in v2.0?
 
-Modern AI coding setups quickly accumulate powerful skills and MCP servers — **Superpowers**, **Ponytail**, **Context7**, **Serena LSP**, **Sequential Thinking**, **Memory Graph**, **Fetch**, **RTK**, **OpenSpec**, **Beads**, **UI/UX Pro Max**, **Emil Design Engineering**, **Modern Web Guidance**, **Chrome DevTools**, and **Caveman**.
+Most "orchestrator" prompts hurt agent quality by forcing the model to cascade-load 10+ conflicting skills on every single turn. **Master Workflow v2.0** eliminates context thrashing with a strict split:
 
-The problem isn't lacking tools — it's **orchestration friction**:
-- Remembering to invoke the right skill at the right moment slows you down.
-- Calling every skill blindly wastes tokens and bloats context.
-- Without a clear lifecycle, agents jump straight into coding without thinking, verifying docs, or testing.
-
-**Master Workflow** solves this with two lightweight pieces:
-1. **`rules/AGENTS.md`** (~18 lines, ultra-low token overhead) — sets a **Senior / Principal Software Engineer** mindset and auto-routes non-trivial work to the orchestrator.
-2. **`skills/master-workflow/SKILL.md`** — a progressive-disclosure, 5-phase engineering playbook that activates **only the exact skills and MCP servers relevant to the current phase** (e.g., automatically skipping UI/UX tools on pure backend/CLI tasks).
+1. **`rules/AGENTS.md` (Always-On Tie-Breakers, 27 lines)** — does **not** force-load `master-workflow` on routine edits. Instead, it resolves ideological conflicts between installed plugins using observable conditions (`ponytail` vs. `test-driven-development`, `emil` motion vs. `ui-ux-pro-max` GSAP presets, single task tracker precedence, and model-invocable skills vs. user-only `/slash` commands).
+2. **`skills/master-workflow/SKILL.md` (On-Demand Playbook, < 500 words)** — loads **only** on greenfield projects, multi-module architectural refactors, or explicit `/master-workflow` invocations, guiding the agent through 4 crisp stages without repeating built-in system prompt catalogs.
 
 ---
 
-## Architecture & 5-Phase Lifecycle
+## Architecture & 4-Stage Greenfield Playbook
 
 ```mermaid
 flowchart LR
-    P0["Phase 0: Orient & Scope<br/>/teamwork check • Memory • Beads • Serena • RTK"] -->
-    P1["Phase 1: Think & Design<br/>Sequential Thinking • Brainstorming • Context7 • Fetch • Plan/OpenSpec"] -->
-    P2["Phase 2: UI/UX & Motion<br/>(Web/UI only)<br/>Modern Web • UI/UX Pro Max • Emil"] -->
-    P3["Phase 3: Lean Build<br/>Ponytail (YAGNI) • Superpowers TDD • Parallel Subagents"] -->
-    P4["Phase 4: Verify & Ship<br/>Systematic Debugging • Chrome DevTools • break-ui • Verification • Memory"]
+    S1["Stage 1: Architecture Contract<br/>Memory Graph • Brainstorming • Context7 • Single Plan"] -->
+    S2["Stage 2: UI & RTL Tokens<br/>(UI tasks only)<br/>Modern Web • UI/UX Pro Max (--rtl) • Primitives"] -->
+    S3["Stage 3: Vertical Slices<br/>Ponytail Minimalism • Targeted TDD • Emil Motion"] -->
+    S4["Stage 4: Hard Verification<br/>Build/Tests (RTK) • Browser Subagent • break-ui • Final Diff Audit"]
 ```
 
-### Key Behaviors
-- **Senior / Principal Engineer Mindset**: Owns architecture, security, data integrity, failure modes, and edge cases — pushes back constructively on vague or risky specs instead of blindly agreeing.
-- **Proactive Slash Command Guidance**: Automatically suggests `/teamwork` upfront on large multi-module/full-stack projects (plus `/grill-me`, `/plan`, `/boost`, `/goal`, and `/compact` when they fit).
-- **Zero-Guess API Grounding**: Verifies library and framework APIs against live documentation via `context7` or `web-fetch` before writing code.
-- **Token-Efficient by Default**: Uses `serena` LSP symbol lookup on medium/large repos, `rtk` for noisy terminal/test logs, and `ponytail` to eliminate over-engineering and dead abstractions.
-- **RTL & Modern UI Excellence**: Automatically applies `--rtl` guidance for Persian/Arabic/Hebrew interfaces in `ui-ux-pro-max`, combined with `modern-web-guidance` and Emil Kowalski's design engineering skills (`pick-ui-library`, `animate`, `choreograph`, `break-ui`, `mobile-native`, `fix-layout-shift`).
+### Conflict & Tool Precedence (Tie-Breakers)
 
----
-
-## Coordinated Skills & MCP Matrix
-
-| Phase / Need | Skill or MCP Server Activated |
+| Conflict / Decision | Deterministic Rule in `v2.0` |
 | :--- | :--- |
-| **Large multi-module / full-stack project** | Proactively recommends `/teamwork` (and `/plan`, `/grill-me`, `/boost`, `/goal`) |
-| **Complex reasoning & trade-offs** | `sequential-thinking` MCP |
-| **Cross-session architecture memory** | `memory-graph` MCP |
-| **Up-to-date library & framework docs** | `context7` MCP |
-| **Clean Markdown from doc/RFC URLs** | `web-fetch` MCP |
-| **Symbol-level code navigation & edits** | `serena` MCP (LSP) |
-| **Compact shell, git & test logs** | `rtk` (`rtk git diff`, `rtk pytest`, `rtk npm test`) |
-| **Anti-over-engineering & minimal diffs** | `ponytail`, `ponytail-review`, `ponytail-audit` |
-| **Spec, design, TDD, debug & verification** | `brainstorming`, `writing-plans`, `test-driven-development`, `systematic-debugging`, `verification-before-completion` (`Superpowers`) |
-| **Brownfield delta specifications** | `openspec-propose`, `openspec-apply-change`, `openspec-archive-change` |
-| **Long-horizon task dependency graph** | `beads` (`bd`) |
-| **Modern web standards & design systems** | `modern-web-guidance`, `ui-ux-pro-max` (`--design-system`, `--rtl`), `design-system`, `ui-styling` |
-| **Micro-interactions, motion & UI stress-tests** | `ask-emil`, `emil-design-eng`, `pick-ui-library`, `prototype`, `animate`, `choreograph`, `gestures`, `break-ui`, `mobile-native`, `fix-layout-shift`, `review-animations`, `learn-taste` |
-| **Live browser, accessibility & LCP audit** | `chrome-devtools`, `a11y-debugging`, `debug-optimize-lcp` |
-| **Terse output & compact commits** | `caveman`, `caveman-commit`, `caveman-review` |
-
-> **Graceful degradation:** You don't need every single plugin above installed. Master Workflow coordinates whichever tools are available in your environment and skips anything irrelevant to your task.
+| **`ponytail` vs. `test-driven-development`** | **Default to `ponytail`** (smallest complete diff, stdlib first). Escalate to strict Red-Green TDD **only** for auth/security, money/billing, parsers, state machines, and bug regressions. |
+| **Multiple Task Trackers** | Pick **one** source of truth per repo: `openspec/` -> `.beads/` (`bd`, never `bd init` unprompted) -> native `update_steps`. |
+| **File Reading vs. LSP** | Use `serena_serena-lsp` symbol navigation when a repository exceeds `50` source files. |
+| **UI Tokens vs. Motion Philosophy** | Use `ui-ux-pro-max` (`python3 "$HOME/.../search.py"`, plus `--rtl` for Persian/Arabic/Hebrew) **once** for palettes/tokens; **Emil** (`emil-design-eng`, `animate`, `choreograph`, `gestures`) overrides GSAP presets for interactions and motion. |
+| **User-Only Emil Slash Skills** | Never auto-invoke `disable-model-invocation: true` skills (`/ask-emil`, `/pick-ui-library`, `/prototype`, `/review-animations`, `/learn-taste`); recommend them to the user as `/slash` commands when appropriate. |
+| **Live Browser Verification** | Delegate rendered UI, console, and RTL checks to Antigravity's built-in `browser` subagent (and stress-test worst-case/Persian strings with `break-ui`). |
 
 ---
 
 ## Installation
 
-### Google Antigravity (Recommended — Global Plugin)
+### Google Antigravity (Global Plugin)
 
-Clone directly into your Antigravity plugins directory:
+Clone directly into your Antigravity plugins directory (or `git pull` to upgrade from v1.0):
 
 ```bash
 git clone https://github.com/l8PYGIT/master-workflow.git ~/.gemini/config/plugins/master-workflow
 ```
 
-Antigravity automatically discovers `plugin.json`, loads `rules/AGENTS.md`, and exposes `/master-workflow` starting on your next turn. You can toggle the entire plugin on or off anytime from **Customizations → Master Dev Workflow**.
+Antigravity discovers `plugin.json`, applies `rules/AGENTS.md` automatically, and exposes `/master-workflow` on demand.
 
 ### Project-Scoped Installation (Team Repo)
-
-Copy the skill and rule into your repository's `.agents/` directory:
 
 ```bash
 mkdir -p .agents/skills .agents/rules
@@ -99,33 +70,23 @@ cp master-workflow/rules/AGENTS.md .agents/rules/master-workflow.md
 
 ### Compatible Ecosystems
 
-Because `skills/master-workflow/SKILL.md` and `rules/AGENTS.md` follow the open Agent Skills & `AGENTS.md` conventions, it also works with **Claude Code**, **Cursor**, **Codex CLI**, **OpenCode**, and **Windsurf** by copying `skills/master-workflow/` into your agent's skills directory.
+Follows the open Agent Skills (`SKILL.md`) and `AGENTS.md` specifications — compatible with **Google Antigravity**, **Claude Code**, **Cursor**, **Codex CLI**, **OpenCode**, and **Windsurf**.
 
 ---
 
 ## Usage Examples
 
-### 1. Starting a New Project (No Skill Names Needed)
-> "Build a Persian (RTL) task dashboard with Next.js, Tailwind, backend API, authentication, and progress charts."
-
-Master Workflow automatically:
-1. Evaluates scale and offers `/teamwork` if you want parallel multi-agent execution.
-2. Recalls past preferences from `memory-graph` and verifies current Next.js/Tailwind docs via `context7`.
-3. Reasons through auth/security architecture via `sequential-thinking` + `brainstorming`.
-4. Generates an RTL-safe visual system via `modern-web-guidance` + `ui-ux-pro-max --rtl` + `emil` (`pick-ui-library`, `animate`).
-5. Implements cleanly with `ponytail` (no bloat) + `test-driven-development` + `rtk`.
-6. Verifies live layout, mobile quirks, worst-case text, and real test/build passes before declaring done.
-
-### 2. Reviewing & Auditing an Existing Codebase
-> "Review and audit this codebase as a senior engineer (report only first): prioritize bugs, security issues, performance bottlenecks, over-engineered/dead code, and missing tests."
-
-Master Workflow uses `serena` for low-token symbol inspection, `ponytail-audit` for bloat/risk detection, and `sequential-thinking` for root-cause analysis — then waits for your approval before applying minimal, test-backed fixes.
-
-### 3. Explicit Invocation
-Invoke anytime directly with:
+### 1. Greenfield Full-Stack / RTL Build
 ```text
-/master-workflow
+/master-workflow Build a Persian (RTL) invoicing & analytics app with Next.js, authentication, and billing ledger.
 ```
+- Locks a concise **Architecture Contract** and verifies SDK docs via `context7` before scaffolding.
+- Checks `--rtl` layout compatibility and exports CSS tokens via `ui-ux-pro-max`.
+- Applies strict Red-Green TDD on auth and billing math while keeping UI glue minimal (`ponytail` + `emil-design-eng`).
+- Verifies build/tests and inspects live RTL rendering via the `browser` subagent + `break-ui`.
+
+### 2. Daily Feature / Bugfix (Zero Orchestrator Overhead)
+Just ask normally — `AGENTS.md` keeps skills lazy-loaded, enforces `ponytail` minimalism, requires a failing regression test first on bug fixes, and blocks unverified completion claims.
 
 ---
 
@@ -133,12 +94,12 @@ Invoke anytime directly with:
 
 ```text
 master-workflow/
-├── plugin.json                        # Antigravity plugin manifest
+├── plugin.json                        # Antigravity plugin manifest (v2.0.0)
 ├── rules/
-│   └── AGENTS.md                      # Lightweight Senior Engineer auto-routing rule
+│   └── AGENTS.md                      # Always-on Principal Engineer posture & conflict tie-breakers
 ├── skills/
 │   └── master-workflow/
-│       └── SKILL.md                   # Complete 5-phase orchestration playbook
+│       └── SKILL.md                   # On-demand 4-stage greenfield & refactor playbook (< 500 words)
 ├── assets/
 │   ├── banner.jpg                     # GitHub README hero banner
 │   └── logo.svg                       # Vector plugin logo
@@ -146,12 +107,6 @@ master-workflow/
 ├── README.fa.md                       # Persian documentation (مستندات فارسی)
 └── LICENSE                            # MIT License
 ```
-
----
-
-## Customization
-
-Edit `skills/master-workflow/SKILL.md` to add or remove tools matching your personal stack, and edit `rules/AGENTS.md` to tune your always-on engineering guardrails. Keep `rules/AGENTS.md` short (< 25 lines) so baseline token overhead stays minimal.
 
 ---
 

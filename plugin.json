@@ -1,8 +1,8 @@
 {
   "name": "master-workflow",
-  "displayName": "Master Dev Workflow (Senior Engineer Orchestrator)",
-  "description": "Senior / Principal Software Engineer orchestrator that automatically coordinates all installed skills and MCP servers across every phase of a project.",
-  "version": "1.0.0",
+  "displayName": "Master Dev Workflow (Principal Engineer Playbook)",
+  "description": "Lean Principal Engineer precedence rules and greenfield/refactor playbook coordinating Superpowers, Ponytail, Serena, Context7, UI/UX Pro Max, and Emil Design Engineering without context bloat.",
+  "version": "2.0.0",
   "author": {
     "name": "l8PY",
     "url": "https://github.com/l8PYGIT"
@@ -11,8 +11,8 @@
   "repository": "https://github.com/l8PYGIT/master-workflow",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
-    "Start a new project using /master-workflow with the best architecture and UI",
-    "Review and audit this codebase as a senior engineer (report only first)",
-    "Build and verify this feature end-to-end with /master-workflow"
+    "Architect and build a new project from scratch with /master-workflow",
+    "Plan and execute a multi-module refactor using /master-workflow",
+    "Audit this codebase as a principal engineer (report only first)"
   ]
 }
