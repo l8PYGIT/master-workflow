@@ -1,8 +1,8 @@
 {
   "name": "master-workflow",
   "displayName": "Master Dev Workflow (Principal Engineer & Pragmatic Intuition)",
-  "description": "Lean Principal Engineer precedence rules, Claude-style pragmatic gap-filling (narrow scope, complete plumbing with Ponytail), and a 4-stage greenfield/refactor playbook.",
-  "version": "2.1.0",
+  "description": "Lean Principal Engineer precedence rules, Claude-style pragmatic gap-filling, permission-safe PreToolUse RTK log compression hook, and a 4-stage greenfield/refactor playbook.",
+  "version": "2.2.0",
   "author": {
     "name": "l8PY",
     "url": "https://github.com/l8PYGIT"

@@ -16,11 +16,12 @@
 
 ---
 
-## Architecture Overview (`v2.1`)
+## Architecture Overview (`v2.2`)
 
 1. **`rules/AGENTS.md` (Always-On Posture & Tie-Breakers)** — active on every turn without cascade-loading 10+ skills. Enforces Principal Engineer judgment, resolves plugin conflicts deterministically, and pairs `ponytail` minimalism with unspoken gap-filling.
-2. **`skills/pragmatic-intuition/SKILL.md` (`/pragmatic-intuition`, < 350 words)** — turns terse or half-formed feature requests into production-complete changes by closing the **5 Unspoken Gaps** (idiom camouflage, caller blast-radius, defensive runtime/race guards, 4 UI states, and XY-problem radar) without adding unrequested features.
-3. **`skills/master-workflow/SKILL.md` (`/master-workflow`, < 500 words)** — loads **only** on greenfield projects, multi-module architectural refactors, or explicit `/master-workflow` calls.
+2. **`hooks.json` + `hooks/rtk_rewrite.py` (Permission-Safe Automatic `rtk` Hook)** — intercepts simple, noisy read-only git/test/lint commands (`git status/diff/log/show`, `pytest`, `cargo test/check/clippy/build`, `go test`, `vitest`, `jest`, `eslint`, `tsc`, `ruff check`, `mypy`) via `PreToolUse` and routes them through `rtk` automatically while preserving host permission checks (`decision: "ask"`), skipping compound/piped/mutating/daemon commands, and failing open if `rtk` is not installed.
+3. **`skills/pragmatic-intuition/SKILL.md` (`/pragmatic-intuition`, < 450 words)** — turns terse or half-formed feature requests into production-complete changes by closing the **5 Unspoken Gaps** (idiom camouflage, caller blast-radius, defensive runtime/race guards, 4 UI states, and XY-problem radar) without adding unrequested features.
+4. **`skills/master-workflow/SKILL.md` (`/master-workflow`, ~500 words)** — loads **only** on greenfield projects, multi-module architectural refactors, or explicit `/master-workflow` calls.
 
 ---
 
