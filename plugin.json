@@ -1,8 +1,8 @@
 {
   "name": "master-workflow",
   "displayName": "Master Dev Workflow (Principal Engineer & Pragmatic Intuition)",
-  "description": "Lean Principal Engineer precedence rules, Claude-style pragmatic gap-filling, permission-safe PreToolUse RTK log compression hook, and a 4-stage greenfield/refactor playbook.",
-  "version": "2.2.0",
+  "description": "Blunt, zero-sycophancy Principal Engineer posture, always-on Pragmatic Intuition (narrow scope, complete plumbing with Ponytail), permission-safe PreToolUse RTK hook, and a 4-stage greenfield/refactor playbook.",
+  "version": "2.3.0",
   "author": {
     "name": "l8PY",
     "url": "https://github.com/l8PYGIT"
@@ -11,8 +11,8 @@
   "repository": "https://github.com/l8PYGIT/master-workflow",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
+    "Ruthlessly audit and critique this architecture or skill with zero sugarcoating",
     "Architect and build a new project from scratch with /master-workflow",
-    "Implement this feature completely (close unspoken edge cases without bloat) using /pragmatic-intuition",
-    "Plan and execute a multi-module refactor using /master-workflow"
+    "Implement this feature completely (close unspoken edge cases without bloat)"
   ]
 }

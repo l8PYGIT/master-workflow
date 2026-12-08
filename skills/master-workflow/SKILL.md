@@ -9,10 +9,10 @@ description: Use when starting a greenfield project from scratch, executing a mu
 
 End-to-end execution contract for greenfield projects and multi-module refactors. Load sub-skills **lazily per stage** — never pre-read all skills upfront.
 
-## Stage 1: Context & Architecture Contract (Before Code)
+## Stage 1: Ruthless Architecture Contract (Before Code)
 
 1. **Memory**: Query `memory-mcp_memory-graph` (`search_nodes`) for prior decisions on this project.
-2. **Trade-offs & XY Check**: If data models, auth, or scope are open, run `brainstorming` (add `sequential-thinking_sequential-thinking` for multi-constraint security/state problems). Get user sign-off on a short **Architecture Contract** (stack, trust boundaries, failure modes, non-goals) before scaffolding.
+2. **Ruthless Trade-off & XY Audit**: Push back bluntly (zero sycophancy) on over-engineered, contradictory, or risky requirements. If data models, auth, or scope are open, run `brainstorming` (add `sequential-thinking_sequential-thinking` for multi-constraint security/state problems). Get user sign-off on a short **Architecture Contract** (stack, trust boundaries, failure modes, explicit non-goals) before scaffolding.
 3. **SDK Grounding**: Verify current APIs via `context7_context7` (`resolve-library-id` -> `query-docs`) or `fetch-mcp_web-fetch`.
 4. **One Plan**: Use `openspec-propose` if `openspec/` exists; otherwise write an atomic plan via `writing-plans` and track active steps in `update_steps` (touch `bd` / `beads` only if `.beads/` already exists).
 
@@ -39,15 +39,15 @@ End-to-end execution contract for greenfield projects and multi-module refactors
 
 ## Stage 4: Verification & Handoff
 
-1. **Hard Checks**: Run build, typecheck, lint, and tests (prefix noisy suites with `rtk` if installed). On failure, stop and run `systematic-debugging`.
+1. **Hard Checks**: Run build, typecheck, lint, and tests (auto-compressed by the plugin's `rtk` hook). On failure, stop and run `systematic-debugging`.
 2. **Live UI Audit** (when UI exists): Start the local server, verify visual/RTL/console state via the built-in `browser` subagent, and stress-test worst-case/Persian inputs with `break-ui`. Point the user to `/review-animations` or `/learn-taste` when helpful.
-3. **Final Gate (`ponytail-review` + `verification-before-completion`)**: Strip dead code, persist durable decisions in `memory-mcp_memory-graph`, and report fresh command output plus 1-2 lines on residual risks.
+3. **Final Gate (`ponytail-review` + `verification-before-completion`)**: Audit your own diff ruthlessly to strip dead code/bloat, persist durable decisions in `memory-mcp_memory-graph`, and report fresh command output plus 1-2 lines on residual risks.
 
 ## Common Mistakes
 
 | Mistake | Fix |
 | :--- | :--- |
+| Rubber-stamping flawed or bloated specs | Push back bluntly with evidence and simpler alternatives before coding. |
 | Pre-loading 10+ skills upfront | Load only the skill needed for the active stage. |
 | Auto-invoking `ask-emil`, `pick-ui-library`, `prototype`, `review-animations`, `learn-taste` | Disabled for models (`disable-model-invocation: true`); recommend as `/slash` commands instead. |
 | Confusing `ponytail` with happy-path laziness | Cut unrequested *features*, never cut loading/error states, race guards, or caller updates. |
-| Calling `chrome-devtools` without an active MCP server | Use the built-in `browser` subagent unless a DevTools MCP is listed in `<mcp_servers>`. |
