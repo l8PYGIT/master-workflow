@@ -16,7 +16,7 @@
 این پلاگین چهار لایه مکمل را بدون تورم کانتکست به **Google Antigravity** (و سایر ایجنت‌های سازگار با `SKILL.md` و `AGENTS.md`) اضافه می‌کند:
 
 1. **`rules/AGENTS.md` (قوانین همیشه روشن):** تعیین نقش **Principal Software Engineer**، قوانین حل تضاد بین پلاگین‌ها و پروتکل پر کردن حفره‌های ناگفته در تمام تسک‌های روزمره.
-2. **`hooks.json` + `hooks/rtk_rewrite.py` (هوک خودکار و امن `PreToolUse` برای `rtk`):** دستورات پرحجم خواندنی و تستی (`git status/diff/log/show`، `pytest`، `cargo test/check/clippy/build`، `go test`، `vitest`، `jest`، `eslint`، `tsc`، `ruff check`، `mypy`) را حتی اگر مدل یادش برود، قبل از اجرا به نسخه فشرده‌ی `rtk` تبدیل می‌کند — بدون دور زدن مجوزهای امنیتی Antigravity (`decision: "ask"`) و بدون دست زدن به دستورات زنجیره‌ای، 파이پ‌ها، دیمن‌ها یا دستورات تغییردهنده گیت.
+2. **`hooks.json` + `hooks/rtk_rewrite.py` (هوک خودکار و امن `PreToolUse` برای `rtk`):** دستورات پرحجم خواندنی و تستی (`git status/diff/log/show`، `pytest`، `cargo test/check/clippy/build`، `go test`، `vitest`، `jest`، `eslint`، `tsc`، `ruff check`، `mypy`) را حتی اگر مدل یادش برود، قبل از اجرا به نسخه فشرده‌ی `rtk` تبدیل می‌کند — بدون دور زدن مجوزهای امنیتی Antigravity (`decision: "ask"`) و بدون دست زدن به دستورات زنجیره‌ای، پایپ‌ها، دیمن‌ها یا دستورات تغییردهنده گیت.
 3. **`skills/pragmatic-intuition/SKILL.md` (`/pragmatic-intuition`):** تبدیل پرامپت‌های کوتاه، مبهم یا محاوره‌ای به کد کامل پروداکشن (بدون اضافه کردن فیچرهای نخواسته).
 4. **`skills/master-workflow/SKILL.md` (`/master-workflow`):** پلی‌بوک ۴ مرحله‌ای مخصوص شروع پروژه‌های از صفر (Greenfield) و ریفکتورهای بزرگ چندماژوله با بارگذاری **Lazy**.
 
